@@ -1,0 +1,27 @@
+[mode]
+trading_mode = "Paper"
+
+[exchange]
+api_key = ""
+secret_key = ""
+spot_rest_url = "https://api.binance.com"
+futures_rest_url = "https://fapi.binance.com"
+spot_ws_url = "wss://stream.binance.com:9443/ws"
+futures_ws_url = "wss://fstream.binance.com/ws"
+recv_window = 5000
+
+[strategy]
+symbols = ["BTCUSDT", "ETHUSDT"]
+entry_basis_threshold_pct = "0.50"
+exit_basis_threshold_pct = "0.05"
+stop_loss_basis_pct = "2.0"
+position_size_usdt = "1000.00"
+
+[risk]
+max_total_exposure_usdt = "10000.00"
+max_drawdown_pct = "5.0"
+circuit_breaker_loss_usdt = "500.00"
+max_positions = 5
+
+[metrics]
+report_interval_secs = 60
