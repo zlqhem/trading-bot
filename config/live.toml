@@ -6,8 +6,8 @@ api_key = "${BINANCE_API_KEY}"
 secret_key = "${BINANCE_SECRET_KEY}"
 spot_rest_url = "https://api.binance.com"
 futures_rest_url = "https://fapi.binance.com"
-spot_ws_url = "wss://stream.binance.com:9443/ws"
-futures_ws_url = "wss://fstream.binance.com/ws"
+spot_ws_url = "wss://stream.binance.com:9443"
+futures_ws_url = "wss://fstream.binance.com"
 recv_window = 5000
 
 [strategy]
